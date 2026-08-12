@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "contact": "Contact",
+    "getQuote": "Demander un Devis"
+  },
+  "hero": {
+    "typed1": "Solutions Logicielles",
+    "typed2": "Innovation",
+    "typed3": "Développement",
+    "ctaServices": "Nos Services",
+    "ctaContact": "Contactez-nous",
+    "scroll": "Défiler vers le bas"
+  },
+  "services": {
+    "title": "Nos Services",
+    "slideCounter": "{current} / {total}",
+    "list": [
+      {
+        "title": "Développement Web",
+        "desc": "Création de sites web et d'applications web modernes, responsives et performantes avec React, Next.js et Node.js.",
+        "icon": "fa-globe"
+      },
+      {
+        "title": "Applications Mobiles",
+        "desc": "Création d'applications mobiles natives et multiplateformes pour iOS et Android avec des expériences utilisateur fluides.",
+        "icon": "fa-mobile-screen"
+      },
+      {
+        "title": "Intégration IA",
+        "desc": "Intégration de solutions d'intelligence artificielle et d'apprentissage automatique pour automatiser les processus.",
+        "icon": "fa-brain"
+      },
+      {
+        "title": "Solutions Cloud",
+        "desc": "Déploiement d'infrastructure cloud évolutive sur AWS, Azure et Google Cloud pour fiabilité et sécurité.",
+        "icon": "fa-cloud"
+      },
+      {
+        "title": "Base de Données",
+        "desc": "Conception et optimisation d'architectures de bases de données pour haute disponibilité et intégrité des données.",
+        "icon": "fa-database"
+      },
+      {
+        "title": "QA & Tests",
+        "desc": "Assurance qualité logicielle via des tests manuels et automatisés complets, suivi des bugs et optimisation.",
+        "icon": "fa-vial"
+      },
+      {
+        "title": "Conseil IT",
+        "desc": "Conseil technologique stratégique pour aligner l'infrastructure IT avec les objectifs et accélérer la transformation digitale.",
+        "icon": "fa-handshake"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "form": {
+      "name": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "service": "Service",
+      "selectService": "Sélectionnez un service",
+      "message": "Message",
+      "submit": "Envoyer le Message",
+      "success": "Merci ! Votre message a été envoyé avec succès."
+    },
+    "socialTitle": "Restons Connectés",
+    "followUs": "Suivez-nous"
+  },
+  "footer": {
+    "copyright": "© 2025 EGOS CODE. Tous droits réservés.",
+    "quickLinks": "Liens Rapides"
+  }
+}

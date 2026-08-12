@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "contact": "Contact",
+    "getQuote": "Get a Quote"
+  },
+  "hero": {
+    "typed1": "Software Solutions",
+    "typed2": "Innovation",
+    "typed3": "Development",
+    "ctaServices": "Our Services",
+    "ctaContact": "Contact Us",
+    "scroll": "Scroll Down"
+  },
+  "services": {
+    "title": "Our Services",
+    "slideCounter": "{current} / {total}",
+    "list": [
+      {
+        "title": "Web Development",
+        "desc": "Building modern, responsive, and high-performance websites and web applications using cutting-edge technologies like React, Next.js, and Node.js.",
+        "icon": "fa-globe"
+      },
+      {
+        "title": "Mobile Apps",
+        "desc": "Creating native and cross-platform mobile applications for iOS and Android with seamless user experiences and robust functionality.",
+        "icon": "fa-mobile-screen"
+      },
+      {
+        "title": "AI Integration",
+        "desc": "Integrating artificial intelligence and machine learning solutions to automate processes, gain insights, and enhance decision-making.",
+        "icon": "fa-brain"
+      },
+      {
+        "title": "Cloud Solutions",
+        "desc": "Deploying scalable cloud infrastructure on AWS, Azure, and Google Cloud to ensure reliability, security, and cost-efficiency.",
+        "icon": "fa-cloud"
+      },
+      {
+        "title": "Database",
+        "desc": "Designing and optimizing database architectures for high availability, performance, and data integrity across SQL and NoSQL systems.",
+        "icon": "fa-database"
+      },
+      {
+        "title": "QA & Testing",
+        "desc": "Ensuring software quality through comprehensive manual and automated testing, bug tracking, and performance optimization.",
+        "icon": "fa-vial"
+      },
+      {
+        "title": "IT Consulting",
+        "desc": "Providing strategic technology consulting to help businesses align their IT infrastructure with their goals and drive digital transformation.",
+        "icon": "fa-handshake"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "service": "Service",
+      "selectService": "Select a service",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Thank you! Your message has been sent successfully."
+    },
+    "socialTitle": "Connect With Us",
+    "followUs": "Follow Us"
+  },
+  "footer": {
+    "copyright": "© 2025 EGOS CODE. All rights reserved.",
+    "quickLinks": "Quick Links"
+  }
+}
